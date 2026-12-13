@@ -1,8 +1,8 @@
-rootProject.name = "sparsom"
+rootProject.name = "sp-sparsom-parent"
 include(
     "api",
     "opprydding",
-    "sparsom",
+    "sp-sparsom",
 )
 
 // Sett opp repositories basert på om vi kjører i CI eller ikke

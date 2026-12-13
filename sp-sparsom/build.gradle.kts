@@ -1,16 +1,15 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.sparsom.AppKt"
-    imageName = "helse-sparsom-sparsom"
 }
 
 dependencies {
     implementation(libs.rapids.and.rivers)
     implementation(libs.search.client)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
     implementation(libs.logback.classic)
     implementation(libs.logback.logstash.encoder) {
         exclude("com.fasterxml.jackson.core")

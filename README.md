@@ -1,13 +1,15 @@
 # Sparsom
-![Bygg og deploy app](https://github.com/navikt/helse-sparsom/workflows/Sparsom/badge.svg)
+[![Bygg og deploy sparsom](https://github.com/navikt/sp-sparsom/actions/workflows/main-sparsom.yml/badge.svg)](https://github.com/navikt/sp-sparsom/actions)
 
 Tar vare på aktivitetsloggen fra Spleis i OpenSearch, slik at det går an å se hva Spleis har gjort i en sak.
+
+Imagene heter `sp-sparsom`, `sp-sparsom-api` og `sp-sparsom-opprydding` etter repoet, men Nais-applikasjonene heter av historiske grunner `sparsom`, `sparsom-api` og `sparsom-opprydding` og ikke det samme som imagene.
 
 ## Apper
 
 | App | Hva den gjør |
 |---|---|
-| [sparsom](sparsom) | Lagrer nye aktiviteter fra aktivitetsloggen i OpenSearch |
+| [sparsom](sp-sparsom) | Lagrer nye aktiviteter fra aktivitetsloggen i OpenSearch |
 | [sparsom-api](api) | HTTP-API som henter aktivitetene for en person |
 | [sparsom-opprydding](opprydding) | Sletter aktivitetene til testpersoner i dev |
 
