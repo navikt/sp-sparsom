@@ -9,7 +9,7 @@ jackson-module-kotlin = { group = "tools.jackson.module", name = "jackson-module
 ktor-server-auth-jwt = { group = "io.ktor", name = "ktor-server-auth-jwt" }
 logback-classic = "ch.qos.logback:logback-classic:1.6.8"
 logback-logstash-encoder = "net.logstash.logback:logstash-logback-encoder:9.0"
-rapids-and-rivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
+rapids-and-rivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
 search-client = { module = "com.jillesvangurp:search-client", version.ref = "opensearchClient" }
 sp-libs-logging = { module = "no.nav.sykepenger.libs:sp-libs-logging", version.ref = "sp-libs" }
 tbd-libs-naisful-app = { module = "com.github.navikt.tbd-libs:naisful-app", version.ref = "tbd-libs" }
