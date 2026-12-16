@@ -1,5 +1,5 @@
 [versions]
-opensearchClient = "2.10.2"
+opensearchClient = "2.11.1"
 sykepengerGradlePlugins = "20261214.0829"
 sp-libs = "20261213.1335"
 tbd-libs = "20261213.0952"
